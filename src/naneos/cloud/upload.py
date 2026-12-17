@@ -22,7 +22,7 @@ from naneos.protobuf.protobuf import (
 )
 
 # The v2 API has one endpoint per message type.
-BASE_URL = "https://hg3zkburji.execute-api.eu-central-1.amazonaws.com/dev/proto/v2"
+BASE_URL = "https://upload-timeseries.naneos.ch/prod/proto/v2"
 URL_COMBINED_DATA = f"{BASE_URL}/combined_data"
 URL_UI_CURVE = f"{BASE_URL}/uicurve"
 URL_PULSE_FORM = f"{BASE_URL}/pulseform"
